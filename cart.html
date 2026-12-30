@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Review the dishes in your Alex Eats cart, pick your delivery area and go to checkout">
+    <link rel="icon" href="puplic/images/favicon.svg">
+
+    <title>Your cart · Alex Eats</title>
+
+</head>
+
+<body>
+    <a href="#main">
+        skip to main content
+    </a>
+    <header>
+        <!-- first_div -->
+        <div>
+            <a href="#index.html">
+
+                <img src="puplic/images/logo.svg" width="36" height="36" alt="logo_img">
+                Alex Eats
+            </a>
+            <!-- second_div -->
+            <div>
+                <nav aria-label="main">
+                    <ul>
+                        <li>
+                            <a href="menu.html">Menu</a>
+                        </li>
+                        <li>
+                            <a href="resturants.html">Kitchens</a>
+                        </li>
+                        <li>
+                            <a href="index.html#areas">Where We Deliver</a>
+                        </li>
+                        <li>
+                            <a href="about.html">About us</a>
+                        </li>
+                    </ul>
+
+                </nav>
+                <a href="cart.html">
+                    Cart 4 items
+                </a>
+                <a href="sign-in.html">Sign in</a>
+                <a href="index-ar.html">Arabic</a>
+                <a href="order.html">Order now</a>
+                <nav>
+                    <details>
+                        <summary>Menu</summary>
+                        <ul>
+                            <li>
+                                <a href="menu.html">Menu</a>
+                            </li>
+                            <li>
+                                <a href="resturants.html">Kitchens</a>
+                            </li>
+                            <li>
+                                <a href="index.html#areas">Where We Deliver</a>
+                            </li>
+                            <li>
+                                <a href="about.html">About us</a>
+                            </li>
+                        </ul>
+
+                    </details>
+                </nav>
+
+            </div>
+        </div>
+    </header>
+    <main id="main">
+        <header>
+            <h1>Your Cart</h1>
+            <p>Check your dishes,change the quantities and pick your area. Delivery is free on orders over 400 EGP.</p>
+        </header>
+        <div>
+            <!-- table -->
+            <section>
+                <h2>Dishes in your cart</h2>
+                <!-- first_div -->
+                <div>
+                    <caption>
+                        Dishes in your cart
+                    </caption>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Dish</th>
+                                <th scope="col">Quantity</th>
+                                <th scope="col">Total</th>
+                                <th scope="col">Remove</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">
+                                    <img src="puplic/images/dishes/koshary.svg" width="56" height="42"
+                                        alt="koshary_img">
+                                    <span>Koshary Large</span>
+                                    <span>65 EGP each</span>
+                                </th>
+
+
+                                <td>
+                                    <div>
+                                        <button type="button"> ➖ Decrease quantity <br> of Koshary large</button>
+                                        <output>2</output>
+                                        <button type="button"> ➕ Increase quantity <br> of Koshary large</button>
+
+                                    </div>
+                                </td>
+                                <td>
+                                    130 EGP
+                                </td>
+                                <td><button type="button">Remove Koshary large</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- second_div -->
+                <div>
+                    <h3>Your cart is empty</h3>
+                    <p>Add a dish from the menu to get started.</p>
+                    <a href="menu.html">Browse the menu</a>
+                </div>
+                <!-- third_div -->
+                <div>
+                    <a href="menu.html">Keep shopping</a>
+                    <button type="button">Clear cart</button>
+                </div>
+            </section>
+            <aside>
+                <h2>Order summary</h2>
+                <!-- first_div -->
+                <div>
+                    <label for="">Delivery area
+                        <select name="area">
+                            <option value="raml-staion">Raml Station . 20 EGP</option>
+                            <option value="smouha" selected>Smouha . 25 EGP</option>
+                            <option value="sidi-gaber">Sidi Gaber · 25 EGP</option>
+                            <option value="stanley">Stanley · 25 EGP</option>
+                            <option value="gleem">Gleem · 30 EGP</option>
+                            <option value="miami">Miami · 35 EGP</option>
+                            <option value="montaza">Montaza · 45 EGP</option>
+                            <option value="agami">Agami · 50 EGP</option>
+                        </select>
+                    </label>
+                </div>
+                <!-- second_div -->
+                <div>
+                    <dl>
+                        <dt>Subtotal</dt>
+                        <dd>230 EGP</dd>
+                        <dt>Delivery
+                            <span>Smouha</span>
+                        </dt>
+                        <dd>25 EGP</dd>
+                        <dt>Total</dt>
+                        <dd>255 EGP</dd>
+
+                    </dl>
+                </div>
+                <!-- third_div -->
+                <div>
+                    <label>Free delivery from 400 EGP
+                        <progress value="230" max="400">230 of 400</progress>
+                    </label>You are 170 EGP from free delivery</p>
+                </div>
+                <a href="order.html">Checkout</a>
+                <p>Pay in cash,Vodafone Cash or Instapay </p>
+            </aside>
+        </div>
+
+    </main>
+    <footer>
+        <div>
+            <div>
+                <a href="index.html">
+                    <img src="puplic/images/logo.svg" width="50" height="50" alt="logo_img">
+                    Alex Eats
+                </a>
+                <p>Food from Alexandria's local kitchens,delivered in 30 minutes and paid in EGP</p>
+            </div>
+            <nav aria-label="explore">
+                <h2>Explore</h2>
+                <ul>
+                    <li>
+                        <a href="menu.html">Menu</a>
+                    </li>
+                    <li>
+                        <a href="resturants.html">Kitchens</a>
+                    </li>
+                    <li>
+                        <a href="order.html#fees">Delivery fees</a>
+                    </li>
+                    <li>
+                        <a href="index.html#areas">Where We Deliver</a>
+                    </li>
+                    <li>
+                        <a href="about.html">About us</a>
+                    </li>
+                    <li>
+                        <a href="menu.html">Ask the menu</a>
+                    </li>
+                    <li>
+                        <a href="order.html">My orders</a>
+                    </li>
+                    <li>
+                        <a href="index-ar.html">Arabic version </a>
+
+                    </li>
+                </ul>
+            </nav>
+            <section>
+                <h2>Contact</h2>
+                <address>
+                    <a href="tel:+20100000000"><bdi dir="ltr">+20 100 000 000</bdi></a>
+                    <a href="mailto:hello@alexeats.example">hello@alexeats.example</a>
+                    <a href="https://wa.me/20100000000">WhatsApp us</a>
+                    <p>We Cook from
+                        <time datetime="09:00">9 AM</time>
+                        to
+                        <time datetime="01:00">a AM</time>
+                    </p>
+                </address>
+            </section>
+            <section>
+                <h2>We deliver to</h2>
+                <ul>
+                    <li>raml-station</li>
+                    <li> smouha</li>
+                    <li>stanley</li>
+                    <li>sidi-gaber</li>
+                    <li>gleem</li>
+                    <li>miami</li>
+                    <li>montaza</li>
+                    <li>agami</li>
+
+
+
+
+
+
+                </ul>
+            </section>
+            <div>
+                <p>
+                    ©️2026 Alex Eats <br>
+                    Alexandria,Egypt. <br>
+                    Astatic training sample for the skills Dynmaix FED-101 course
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
